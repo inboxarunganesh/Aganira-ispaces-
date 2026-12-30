@@ -125,7 +125,7 @@ function HotspotDot({ h, active, onOpen }: { h: Hotspot; active: boolean; onOpen
 }
 
 function Scene({ stop, night, arrived, hotspot, onHotspot, onArrive, look, quality }: { stop: number; night: boolean; arrived: boolean; hotspot: number | null; onHotspot: (i: number) => void; onArrive: () => void; look: React.MutableRefObject<{ yaw: number; pitch: number }>; quality: "high" | "fast" }) {
-  const plan = apartmentPlan;
+  const plan = apartmentPla;
   const mmPx = mmPerPx(plan)!;
   const shells = useMemo(() => roomShells(plan), [plan]);
   const ceiling = plan.design.ceilingMm / 1000;
